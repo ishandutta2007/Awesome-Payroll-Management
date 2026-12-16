@@ -18,25 +18,25 @@ The **global payroll software market** was valued at **~$2.97 billion in 2028** 
 
 ## 🏢 SaaS/Hosted Platforms
 
-| Company | Starting Price (USD) | Free Tier / Trial | Valuation / Revenue (2024) | Best For |
+| Company | Starting Price (USD) | Free Tier / Trial | Valuation / Revenue (2024-2025) | Best For |
 |---------|---------------------|-------------------|---------------------------|----------|
-| **ADP Workforce Now** | ~$59/mo base + $4–$6/emp/mo (est.) | 30-day free trial (full features, ≤50 employees) | **$98B market cap** / **$18.9B revenue** (FY2024) | Midsize/large enterprises needing full HCM suite |
-| **Paychex Flex** | ~$39/mo + $5/emp/mo (est.) | 30-day free trial (full features) | **$48B market cap** / **$5.2B revenue** (FY2024) | SMBs wanting bundled payroll + HR with tiered support |
-| **Intuit QuickBooks Payroll** | $50/mo + $6/emp/mo (Core) | 30-day free trial (Core plan, ≤25 employees) | **$180B market cap (Intuit)** / **$16.3B revenue** (FY2024) | SMBs already on QuickBooks wanting transparent multi-state scaling |
+| **ADP Workforce Now** | $79/mo + $4/emp/mo (est., quote-based) | No free trial; demo by request | **$100B market cap** / **$20.6B revenue** (FY2025) | Midsize/large enterprises needing full HCM suite |
+| **Intuit QuickBooks Payroll** | $50/mo + $7/emp/mo (Core); $1/mo promo ×3 mo | 30-day free trial; 3-month promo ($1/mo base) | **$150B market cap (Intuit)** / **$18.8B revenue** (FY2025) | SMBs already on QuickBooks wanting transparent multi-state scaling |
+| **Paychex Flex** | $65/mo + $8/emp/mo | 6 months free payroll (mo 4-9) for new clients 1-49 emp | **$50B market cap** / **$5.57B revenue** (FY2025) | SMBs wanting bundled payroll + HR with tiered support |
 | **Workday HCM (Payroll)** | Custom (est. $100K+/yr) | No free tier; demo only | **$65B market cap** / **$7.3B revenue** (FY2024) | Large enterprises needing unified finance/HR/payroll |
 | **SAP SuccessFactors Payroll** | Custom (est. $150K+/yr) | No free tier; demo only | **$220B market cap (SAP)** / **$3.8B revenue** (SuccessFactors, est.) | Global enterprises with complex multi-country payroll |
-| **Rippling** | $8/emp/mo + $40/mo base | 30-day free trial (full platform, ≤20 employees) | **$13.5B valuation** (Series E, 2024) / **~$500M ARR** (est. 2024) | Companies wanting payroll + HR + IT in one unified system |
-| **Deel** | $29/emp/mo (Global Payroll) | 30-day free trial (≤10 employees, core features) | **$12B valuation** (2024) / **~$800M ARR** (2024) | Companies running multi-country payroll (130+ countries) |
-| **Paylocity** | Custom (est. $2–$4/emp/mo + base) | 30-day free trial (demo environment) | **$11B market cap** / **$1.3B revenue** (FY2024) | Mid-market wanting customizable payroll/HR/compliance platform |
-| **BambooHR** | $10/emp/mo (Core HR) + $6/emp/mo (Payroll add-on) | 7-day free trial (full HR, no payroll) | **$4.5B valuation** (2021) / **~$300M ARR** (est. 2024) | SMBs wanting HR + payroll with volume discounts |
-| **Gusto** | $40/mo + $6/emp/mo (Simple) | **Forever free**: Contractor-only plan ($35/mo + $6/contractor) | **$10B valuation** (2022) / **~$600M ARR** (est. 2024) | SMBs wanting predictable per-employee pricing, unlimited runs |
-| **Justworks** | $8/emp/mo + $50/mo base (Payroll) | 30-day free trial (Payroll plan, ≤10 employees) | **$4.8B valuation** (2022) / **~$400M ARR** (est. 2024) | Small teams wanting PEO benefits or global hiring |
-| **Zenefits** | Custom (est. $10–$14/emp/mo + $6 PEPM payroll) | 14-day free trial (full platform) | **$4.5B valuation** (2021) / **~$250M ARR** (est. 2024) | Businesses wanting HR + payroll + advisory services |
+| **Rippling** | $8/emp/mo + base fee (modular) | Startup Program: free 6 mo for eligible US VC-backed startups | **$13.5B valuation** (Apr 2024) / **~$300M ARR** (2024) | Companies wanting payroll + HR + IT in one unified system |
+| **Deel** | $12/emp/mo (Contractor); $29/emp/mo (EOR); $59/emp/mo (HR/Payroll) | No free trial; demo by request | **$17.3B valuation** (Oct 2025) / **$1B ARR** (2025) | Companies running multi-country payroll (130+ countries) |
+| **Paylocity** | Quote-based only (est. ~$2-3/emp/mo + base) | Free demo only; no free trial | **$12B market cap** / **$1.59B revenue** (FY2025) | Mid-market wanting customizable payroll/HR/compliance platform |
+| **Gusto** | $49/mo + $6/emp/mo (Simple) | No forever-free; free interactive demo (app.gusto-demo.com) | **$9.6B valuation** (2023) / **$1B ARR** (May 2026) | SMBs wanting predictable per-employee pricing, unlimited runs |
+| **Justworks** | $50/mo + $8/emp/mo (Payroll); $79/emp/mo (PEO Basic) | No free trial; demo by request | **~$4.5-5B valuation** (Nov 2021) / Private | Small teams wanting PEO benefits or global hiring |
+| **BambooHR** | ~$4.95/emp/mo (min 5 emp = ~$25/mo), quote-based | 7-day free trial | **~$2.5B valuation** (2021) / Private | SMBs wanting HR + payroll with volume discounts |
+| **Zenefits (TriNet)** | $5/emp/mo base HR (min 5 = $25/mo) + $6/emp/mo payroll | 14-day free trial | **Peak $4.5B valuation** (2015); now TriNet (TNET: $5.2B rev 2025) | Businesses wanting HR + payroll + advisory services |
 | **OnPay** | $36/mo + $4/emp/mo | 30-day free trial (full features) | **$1.2B valuation** (2021) / **~$100M ARR** (est. 2024) | Very small businesses wanting simple, all-inclusive pricing |
 | **Patriot Payroll** | $17/mo + $4/emp/mo | 30-day free trial (full features) | **Private** / **~$50M ARR** (est.) | Micro-businesses wanting lowest-cost full-service payroll |
 
 > **Sorting**: By company valuation/revenue (descending). Public companies by market cap; private by latest known valuation.  
-> **Notes**: "Starting Price" reflects entry-tier list pricing (2025). Add-ons (multi-state, benefits, time tracking) increase cost. Free trials typically require credit card; forever-free plans are noted explicitly.
+> **Notes**: "Starting Price" reflects entry-tier list pricing (2025/2026). Add-ons (multi-state, benefits, time tracking) increase cost. Quote-based platforms show best public estimates. Free trials typically require credit card; special programs noted explicitly.
 
 ---
 
