@@ -42,7 +42,7 @@ The **global payroll software market** was valued at **~$2.97 billion in 2028** 
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | License | Language | Description |
+| Project | ⭐ GitHub_Stars | License | Language | Description |
 |---------|---------|---------|----------|-------------|
 | **[Akaunting](https://github.com/akaunting/akaunting)** | <a href="https://github.com/akaunting/akaunting/stargazers"><img src="https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white" alt="Stars"/></a> | Other | PHP | Online accounting software with payroll module; self-hosted or cloud. |
 | **[Odoo](https://github.com/odoo/odoo)** | <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="Stars"/></a> | LGPL-3.0 | Python | Open-source business apps platform; includes HR/payroll modules via community/enterprise. |
@@ -62,7 +62,7 @@ The **global payroll software market** was valued at **~$2.97 billion in 2028** 
 | **[T4127 Engine](https://github.com/asterling/T4127-Engine)** | <a href="https://github.com/asterling/T4127-Engine/stargazers"><img src="https://img.shields.io/github/stars/asterling/T4127-Engine?style=social&color=white" alt="Stars"/></a> | Other | Python | Canadian payroll deductions calculator (CRA validated). |
 | **[JantaHR](https://github.com/devag7/jantahr)** | <a href="https://github.com/devag7/jantahr/stargazers"><img src="https://img.shields.io/github/stars/devag7/jantahr?style=social&color=white" alt="Stars"/></a> | AGPL-3.0 | TypeScript | India-specific payroll: PF, ESI, TDS, PT, LWF; generates EPF ECR, ESI files, TDS extracts, bank advice. DPDP Act consent ledger. Free on Supabase (≤20 emp). |
 
-> **Sorting**: By GitHub stars (descending). Star badges link to each repo's stargazers page.  
+> **Sorting**: By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page.  
 > **Key Gap**: No open-source project **files returns or remits payments** to tax authorities across jurisdictions — that remains a commercial SaaS capability (Gusto, Rippling, ADP, Deel, Justworks).
 
 ---
